@@ -1,6 +1,6 @@
 ### Hello! I'm dhruv. 👋
 # About Me
-My Website — [dhruvmane.github.io](https://dhruvmane.github.io/)
+My Website — [dhruvmane.site](https://dhruvmane.site/)
 
 # Projects
 Currently Working on..
