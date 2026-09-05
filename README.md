@@ -1,9 +1,5 @@
-### Hello! I'm dhruv. 👋
-# About Me
-My Website — [dhruvmane.site](https://dhruvmane.site/)
+<img width="2000" height="783" alt="github" src="https://github.com/user-attachments/assets/82013037-0406-4d4d-9346-a1c6ee31ce6a" />
 
-# Projects
-Currently Working on..
-- [Mangase](https://github.com/dhruvmane/mangase) — Revolutionize the Manga Reading Experience.
-- [GRAPIFY](https://github.com/dhruvmane/grapify) — Keep your expenses in check with Grapify.
-- [Mahal](https://github.com/dhruvmane/mahal) — opensource spotify-esque client for locally installed music.
+<div align="center">
+  
+</div>
