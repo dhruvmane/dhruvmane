@@ -1,3 +1,18 @@
-<a href="https://dhruvmane.site/" rel="noopener noreferrer" target="_blank">
-  <img width="2000" height="783" alt="github" src="https://github.com/user-attachments/assets/82013037-0406-4d4d-9346-a1c6ee31ce6a" />
-</a>
+### Hello!
+I'm a 2nd year STEM Major (Majoring in CS), a **Music Producer** and a **Game Modder**!\
+I mainly work with **Typescript** & **Golang**\
+Currently learning C, Rust\
+Other tools I'm adept at..
+**FL Studio**
+
+**Links & Contacts**\
+🌏 [dhruvmane.com](https://dhruvmane.com)\
+📩 dhruvmaneofficial@gmail.com
+
+## Projects
+*Currently Working on...*\
+An Online Webnovel Publishing Platform;\
+A UGC Webcomic Library ([Mangase](https://github.com/The-Mangase-Team/website));
+
+*Some Deployed ones...*\
+Personal Goals Tracker ([goalden](https://goalden-five.vercel.app/));
