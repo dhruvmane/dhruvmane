@@ -11,7 +11,7 @@ Other tools I'm adept at..
 
 ## Projects
 *Currently Working on...*\
-An Online Webnovel Publishing Platform;\
+An Online Webnovel Publishing Platform; ([Knovel](https://knovel.ink/))\
 A UGC Webcomic Library ([Mangase](https://github.com/The-Mangase-Team/website));
 
 *Some Deployed ones...*\
